@@ -1,2 +1,10 @@
 # limits-of-arrows-theorem-figure
-Code used for the figure in my LessWrong post:
+LessWrong Post:
+Personal Website Mirror: https://prasad.ac/limits-of-arrows-theorem-in-multi-agent-systems
+
+arrows_theorem_profiles.py generates "arrow_profiles.png" which evaluates four ordinal ranking rules against axioms from Arrow's Theorem
+
+## Notes
+1. Unanimity = Weak Pareto Unanimity, which is still sufficiently strong enough for a proof of Arrow's Theorem
+2. To preserve Unanimity across all preference profiles within Plurality, I broke 1st place ties using Borda scores, then using fixed alphabetical order as a fallback.
+3. For profiles that result in a Condorcet cycle, `majority(p)` returns `None`, thus violating transitivity. To ensure that IIA and Unanimity remain well-defined, `verdict()` does a direct comparison between $i$ and $j$ to decide majority winner.
