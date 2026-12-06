@@ -1,5 +1,6 @@
 # limits-of-arrows-theorem-figure
 LessWrong Post:
+
 Personal Website Mirror: https://prasad.ac/limits-of-arrows-theorem-in-multi-agent-systems
 
 arrows_theorem_profiles.py generates "arrow_profiles.png" which evaluates four ordinal ranking rules against axioms from Arrow's Theorem
