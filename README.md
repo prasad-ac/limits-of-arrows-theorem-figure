@@ -1,5 +1,5 @@
 # limits-of-arrows-theorem-figure
-LessWrong Post:
+LessWrong Post: https://www.lesswrong.com/posts/9messqm4jkuaYbB2C/limits-of-arrow-s-theorem-in-multi-agent-systems
 
 Personal Website Mirror: https://prasad.ac/limits-of-arrows-theorem-in-multi-agent-systems
 
